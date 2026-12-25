@@ -13,18 +13,28 @@
 // }
 
 // lets talk about fragments they are like wrappers made by empty tags
-import React from 'react'
+// import React from 'react'
+
+// const App = () => {
+//   return (
+//     <>
+//       <h1 id='papaji'>hello</h1>
+//       <h2 id='chacha'>hellojii</h2>
+//     </>
+//   )
+// }
+
+// export default App
+
+
+// 
 
 const App = () => {
   return (
-    <>
-      <h1 id='papaji'>hello</h1>
-      <h2 id='chacha'>hellojii</h2>
-    </>
+    <div>
+      <h1>hrllo kaisa hooo saabbbreee</h1>
+    </div>
   )
 }
 
 export default App
-
-
-// 

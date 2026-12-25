@@ -1,0 +1,7 @@
+/* here wee will use tailwind css */
+/* src/index.css */
+@import "tailwindcss";
+/* yaha pehh index.css pehh hammme scrollbar hatana haii */
+#right::-webkit-scrollbar{
+    display:none;
+}
